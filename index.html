@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweetzel & Marvin — Wedding Invitation | July 26, 2026</title>
+    <meta name="description" content="Join us to celebrate the wedding of Sweetzel and Marvin on July 26th, 2026 at Our Lady of Guadalupe Parish Church, Sariaya, Quezon.">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Dancing+Script:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ── NAVIGATION ── -->
+    <header id="mainHeader">
+        <nav>
+            <a href="#home" class="logo">S & M</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#countdown">Countdown</a></li>
+                <li><a href="#details">Details</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#entourage">Entourage</a></li>
+                <li><a href="#gifts">Gifts</a></li>
+                <li><a href="#rsvp">RSVP</a></li>
+            </ul>
+            <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Drawer -->
+    <nav class="mobile-nav" id="mobileNav">
+        <a href="#home"       class="mobile-link">Home</a>
+        <a href="#countdown"  class="mobile-link">Countdown</a>
+        <a href="#details"    class="mobile-link">Details</a>
+        <a href="#story"      class="mobile-link">Our Story</a>
+        <a href="#entourage"  class="mobile-link">Entourage</a>
+        <a href="#gifts"      class="mobile-link">Gifts</a>
+        <a href="#rsvp"       class="mobile-link">RSVP</a>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section id="home" class="hero">
+        <img src="wedding.jpg" alt="Wedding Photo of Sweetzel &amp; Marvin" class="hero-bg-img">
+
+        <div class="hero-content">
+            <!-- Circular Photo Frame -->
+            <div class="hero-photo-frame">
+                <img src="wedding.jpg" alt="Sweetzel &amp; Marvin">
+            </div>
+
+            <span class="hero-eyebrow">Together with their families</span>
+
+            <h1 class="hero-title">
+                Sweetzel <span class="hero-ampersand">&amp;</span> Marvin
+            </h1>
+
+            <div class="hero-divider">
+                <span>💍</span>
+            </div>
+
+            <div class="hero-date">Sunday, July 26th, 2026</div>
+
+            <div class="hero-location">
+                <a href="https://www.google.com/maps/search/?api=1&query=WFM6%2BCXJ%2C+Sariaya%2C+Quezon"
+                   target="_blank" rel="noopener noreferrer">
+                    📍 Our Lady of Guadalupe Parish Church, Sariaya, Quezon
+                </a>
+            </div>
+
+            <a href="#rsvp" class="cta-button">
+                RSVP Now &nbsp;✉
+            </a>
+        </div>
+
+        <!-- Scroll cue -->
+        <div class="scroll-indicator">
+            <div class="scroll-mouse"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+
+    <!-- ── COUNTDOWN ── -->
+    <section id="countdown" class="countdown-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Counting the days</span>
+                <h2 class="section-title">Until We Say <em>"I Do"</em></h2>
+                <div class="ornament"><span>✦</span></div>
+            </div>
+
+            <div id="countdown-timer" class="countdown-timer stagger-children">
+                <div class="countdown-block reveal">
+                    <span class="number" id="days">0</span>
+                    <span class="label">Days</span>
+                </div>
+                <div class="countdown-block reveal">
+                    <span class="number" id="hours">0</span>
+                    <span class="label">Hours</span>
+                </div>
+                <div class="countdown-block reveal">
+                    <span class="number" id="minutes">0</span>
+                    <span class="label">Minutes</span>
+                </div>
+                <div class="countdown-block reveal">
+                    <span class="number" id="seconds">0</span>
+                    <span class="label">Seconds</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ── WEDDING DETAILS ── -->
+    <section id="details" class="details">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">The Celebration</span>
+                <h2 class="section-title">Wedding Details</h2>
+                <div class="ornament"><span>✦</span></div>
+                <p class="section-subtitle">Everything you need to know for our special day</p>
+            </div>
+
+            <!-- Venue Banner -->
+            <div class="venue-banner reveal">
+                🏛️ &nbsp; Our Lady of Guadalupe Parish Church
+            </div>
+
+            <div class="details-grid stagger-children">
+                <div class="detail-card reveal">
+                    <div class="detail-icon">🕐</div>
+                    <h3 class="detail-title">Ceremony</h3>
+                    <div class="detail-info">
+                        4:00 PM<br>
+                        Church Sanctuary<br>
+                        Followed by cocktail hour
+                    </div>
+                </div>
+
+                <div class="detail-card reveal">
+                    <div class="detail-icon">🍽️</div>
+                    <h3 class="detail-title">Reception</h3>
+                    <div class="detail-info">
+                        7:00 PM<br>
+                        Grand Ballroom<br>
+                        Dinner, dancing &amp; celebration
+                    </div>
+                </div>
+
+                <div class="detail-card reveal">
+                    <div class="detail-icon">👗</div>
+                    <h3 class="detail-title">Dress Code</h3>
+                    <div class="detail-info">
+                        Semi-formal Attire<br>
+                        Garden party elegance<br>
+                        Comfortable shoes recommended
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ── OUR STORY ── -->
+    <section id="story" class="story">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">How it began</span>
+                <h2 class="section-title">Our Love Story</h2>
+                <div class="ornament"><span>✦</span></div>
+            </div>
+
+            <!-- Story block 1 -->
+            <div class="story-inner reveal-left">
+                <div class="story-image-wrap">
+                    <div class="frame">💑</div>
+                </div>
+                <div class="story-text-block">
+                    <h3>Where It All <em>Began</em></h3>
+                    <blockquote class="story-quote">
+                        "Love is not finding someone to live with. It's finding someone you can't imagine living without."
+                    </blockquote>
+                    <p>
+                        Our journey began five years ago at a quaint coffee shop. What started as a chance encounter became the foundation of our beautiful love story. Through adventures, lazy Sunday mornings, and everything in between, we've discovered we are truly better together.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Story block 2 -->
+            <div class="story-inner reverse reveal-right" style="margin-top:5rem;">
+                <div class="story-image-wrap">
+                    <div class="frame">💍</div>
+                </div>
+                <div class="story-text-block">
+                    <h3>The Proposal <em>Moment</em></h3>
+                    <p>
+                        Surrounded by the people we love most, we're ready to say "I do" and begin our next chapter as husband and wife. We can't wait to celebrate this moment with you and create memories that will last a lifetime.
+                    </p>
+                    <blockquote class="story-quote">
+                        "And so the adventure begins…"
+                    </blockquote>
+                </div>
+            </div>
+
+            <!-- Timeline -->
+            <div style="margin-top: 6rem;">
+                <div class="section-header reveal">
+                    <span class="section-badge">Our milestones</span>
+                    <h2 class="section-title">The Journey</h2>
+                    <div class="ornament"><span>✦</span></div>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">2021</span>
+                            <h4>First Meeting</h4>
+                            <p>A chance encounter that changed everything.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">2022</span>
+                            <h4>First Date</h4>
+                            <p>A memorable evening under the stars.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">2024</span>
+                            <h4>The Proposal</h4>
+                            <p>Down on one knee with a heart full of love.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">2026</span>
+                            <h4>Forever Together</h4>
+                            <p>Our wedding day — July 26th, 2026.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ── ENTOURAGE ── -->
+    <section id="entourage" class="entourage">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">The people we love</span>
+                <h2 class="section-title">Meet Our Entourage</h2>
+                <div class="ornament"><span>✦</span></div>
+            </div>
+
+            <div class="entourage-grid stagger-children">
+                <div class="entourage-member reveal">
+                    <div class="entourage-avatar">👸</div>
+                    <h3>Maid of Honor</h3>
+                    <p>Jane Dela Cruz</p>
+                </div>
+                <div class="entourage-member reveal">
+                    <div class="entourage-avatar">🤵</div>
+                    <h3>Best Man</h3>
+                    <p>John Santos</p>
+                </div>
+                <div class="entourage-member reveal">
+                    <div class="entourage-avatar">💐</div>
+                    <h3>Bridesmaids</h3>
+                    <p>Anna, Bea, Carla</p>
+                </div>
+                <div class="entourage-member reveal">
+                    <div class="entourage-avatar">🎩</div>
+                    <h3>Groomsmen</h3>
+                    <p>Mark, Paolo, Luis</p>
+                </div>
+                <div class="entourage-member reveal">
+                    <div class="entourage-avatar">🌸</div>
+                    <h3>Flower Girl</h3>
+                    <p>Lily Mae</p>
+                </div>
+                <div class="entourage-member reveal">
+                    <div class="entourage-avatar">💍</div>
+                    <h3>Ring Bearer</h3>
+                    <p>Jacob Miguel</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ── GIFTS ── -->
+    <section id="gifts" class="gifts">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">Gift Registry</span>
+                <h2 class="section-title">A Little Something</h2>
+                <div class="ornament"><span>✦</span></div>
+            </div>
+
+            <div class="gift-content-wrap">
+                <p class="gift-text reveal">
+                    Your presence at our wedding is the greatest gift of all! However, if you wish to honor us with a gift, we've created an option to help us start our married life together beautifully.
+                </p>
+
+                <div class="gift-card reveal">
+                    <div class="gift-icon-wrap">💝</div>
+                    <h3 class="gift-title">Cash Gift</h3>
+                    <p class="gift-description">
+                        A monetary gift to help us build our new chapter together. Every contribution, big or small, is deeply appreciated and will be cherished.
+                    </p>
+                    <a href="#" class="gift-link">Send a Gift ✉</a>
+                </div>
+
+                <p class="gift-text reveal" style="margin-top:2rem;">
+                    Please know that your presence is more important than any present. We are simply grateful to share this special day with you!
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ── UNPLUGGED ── -->
+    <section class="unplugged">
+        <div class="container">
+            <div class="unplugged-content">
+                <span class="unplugged-icon">📵</span>
+                <h2 class="unplugged-title reveal">Unplugged Ceremony</h2>
+                <p class="unplugged-text reveal">
+                    We kindly request that you keep your phones, cameras, and other devices turned off or silenced during our ceremony. We want this moment to be about love, presence, and connection.
+                </p>
+                <div class="unplugged-highlight reveal">
+                    <p>
+                        <strong>Our professional photographer will capture every precious moment</strong>
+                        and we'll happily share these memories with you after the celebration!
+                    </p>
+                </div>
+                <p class="unplugged-text reveal">
+                    Your undivided attention and warm smiles are the best gift you can give us as we exchange vows.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ── RSVP ── -->
+    <section id="rsvp" class="rsvp">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">We hope to see you there</span>
+                <h2 class="section-title">Kindly Respond</h2>
+                <div class="ornament"><span>✦</span></div>
+                <p class="section-subtitle">Please RSVP by June 30th, 2026</p>
+            </div>
+
+            <div class="rsvp-wrapper reveal">
+                <div class="rsvp-form-header">
+                    <h3>Will you join us?</h3>
+                    <p>Fill out the form below to confirm your attendance</p>
+                </div>
+
+                <div class="rsvp-form-body">
+                    <form id="rsvpForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="Your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Will you attend? *</label>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="attendance" value="yes" required>
+                                    Joyfully accepts ✓
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="attendance" value="no">
+                                    Regretfully declines
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" name="guests">
+                                <option value="1">Just me (1)</option>
+                                <option value="2">2 guests</option>
+                                <option value="3">3 guests</option>
+                                <option value="4">4 guests</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dietary">Dietary Restrictions</label>
+                            <input type="text" id="dietary" name="dietary" placeholder="e.g. Vegetarian, Gluten-free…">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message to the Couple</label>
+                            <textarea id="message" name="message" placeholder="Share your wishes or a special message…"></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Send RSVP 💌</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ── FOOTER ── -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">S & M</div>
+            <div class="footer-tagline">Forever starts July 26, 2026</div>
+            <div class="footer-divider"></div>
+            <div class="footer-info">Sweetzel &amp; Marvin • Our Lady of Guadalupe Parish Church, Sariaya, Quezon</div>
+            <p>Made with 💕 for our special day</p>
+        </div>
+    </footer>
+
+    <!-- Floating Hearts -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- ══════════════════════════════════════════════════ -->
+    <script>
+    // ─── Countdown ──────────────────────────────────────
+    const targetDate = new Date("2026-07-26T16:00:00+08:00").getTime();
+
+    function updateCountdown() {
+        const now = Date.now();
+        const distance = targetDate - now;
+
+        if (distance < 0) {
+            document.getElementById("countdown-timer").innerHTML =
+                '<div class="countdown-block"><span class="number">🎉</span><span class="label">Today!</span></div>';
+            return;
+        }
+
+        document.getElementById("days").textContent    = Math.floor(distance / 86400000);
+        document.getElementById("hours").textContent   = Math.floor((distance % 86400000) / 3600000);
+        document.getElementById("minutes").textContent = Math.floor((distance % 3600000)  / 60000);
+        document.getElementById("seconds").textContent = Math.floor((distance % 60000)    / 1000);
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+
+    // ─── Sticky nav ─────────────────────────────────────
+    const header = document.getElementById('mainHeader');
+    window.addEventListener('scroll', () => {
+        header.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+
+    // ─── Hamburger menu ──────────────────────────────────
+    const hamburger  = document.getElementById('hamburgerBtn');
+    const mobileNav  = document.getElementById('mobileNav');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        mobileNav.classList.toggle('open');
+        document.body.style.overflow = mobileNav.classList.contains('open') ? 'hidden' : '';
+    });
+
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            mobileNav.classList.remove('open');
+            document.body.style.overflow = '';
+        });
+    });
+
+
+    // ─── Smooth scroll ──────────────────────────────────
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                e.preventDefault();
+                const headerH = header.offsetHeight;
+                const top = target.getBoundingClientRect().top + window.pageYOffset - headerH;
+                window.scrollTo({ top, behavior: 'smooth' });
+            }
+        });
+    });
+
+
+    // ─── Scroll-reveal ──────────────────────────────────
+    const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                revealObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => {
+        revealObserver.observe(el);
+    });
+
+
+    // ─── RSVP form ──────────────────────────────────────
+    document.getElementById('rsvpForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name       = this.name.value;
+        const attendance = this.attendance.value;
+        const message    = attendance === 'yes'
+            ? `🎉 Thank you, ${name}! We're so excited to celebrate with you on July 26th!`
+            : `💕 Thank you for letting us know, ${name}. We'll miss you, but we'll be sure to share our memories!`;
+
+        // Swap form for success message
+        const body = document.querySelector('.rsvp-form-body');
+        body.innerHTML = `
+            <div style="text-align:center; padding: 3rem 2rem;">
+                <div style="font-size:4rem; margin-bottom:1rem;">💌</div>
+                <h3 style="font-family:'Playfair Display',serif; font-size:1.6rem; color:var(--charcoal); margin-bottom:1rem;">RSVP Received!</h3>
+                <p style="color:var(--muted); line-height:1.8;">${message}</p>
+            </div>`;
+    });
+
+
+    // ─── Floating hearts ────────────────────────────────
+    const heartsContainer = document.getElementById('floatingHearts');
+    const HEARTS = ['💕','💗','💖','🌸','✨'];
+
+    function createHeart() {
+        const el = document.createElement('div');
+        el.classList.add('heart');
+        el.textContent = HEARTS[Math.floor(Math.random() * HEARTS.length)];
+        el.style.left = Math.random() * 100 + 'vw';
+        el.style.animationDuration = (Math.random() * 4 + 6) + 's';
+        el.style.animationDelay    = Math.random() * 2 + 's';
+        el.style.fontSize = (Math.random() * 0.8 + 0.8) + 'rem';
+        heartsContainer.appendChild(el);
+        setTimeout(() => el.remove(), 10000);
+    }
+
+    setInterval(createHeart, 3000);
+
+
+    // ─── Button ripple ──────────────────────────────────
+    document.querySelectorAll('.cta-button, .submit-btn, .gift-link').forEach(btn => {
+        btn.addEventListener('click', function(e) {
+            const ripple = document.createElement('span');
+            const rect = this.getBoundingClientRect();
+            const size = Math.max(rect.width, rect.height);
+            ripple.style.cssText = `
+                position:absolute; border-radius:50%; pointer-events:none;
+                width:${size}px; height:${size}px;
+                left:${e.clientX - rect.left - size/2}px;
+                top:${e.clientY - rect.top - size/2}px;
+                background:rgba(255,255,255,0.4);
+                transform:scale(0); animation:rippleAnim 0.6s linear;`;
+            this.style.position = 'relative';
+            this.style.overflow = 'hidden';
+            this.appendChild(ripple);
+            setTimeout(() => ripple.remove(), 600);
+        });
+    });
+
+    const rippleStyle = document.createElement('style');
+    rippleStyle.textContent = `
+        @keyframes rippleAnim {
+            to { transform:scale(4); opacity:0; }
+        }`;
+    document.head.appendChild(rippleStyle);
+    </script>
+</body>
+</html>
